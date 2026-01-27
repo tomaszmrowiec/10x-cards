@@ -1,93 +1,92 @@
-# 10x Astro Starter
+# 10x-cards
 
-A modern, opinionated starter template for building fast, accessible, and AI-friendly web applications.
+## Project Description
+
+**10x-cards** is a web application designed to streamline the process of creating and managing educational flashcards. By leveraging Large Language Models (LLMs), the application solves the problem of time-consuming manual flashcard creation.
+
+Users can simply paste text (e.g., from a textbook or article), and the AI automatically generates a set of relevant questions and answers. The platform supports spaced repetition learning to maximize retention.
+
+### Key Features
+*   **AI-Powered Generation**: Generate flashcards instantly from text input (1k-10k characters).
+*   **Study Mode**: Integrated spaced repetition sessions.
+*   **Flashcard Management**: Create manually, edit, or delete flashcards.
+*   **User Accounts**: Secure registration, login, and data privacy.
+*   **Performance Tracking**: Track accepted vs. rejected AI suggestions.
 
 ## Tech Stack
 
-- [Astro](https://astro.build/) v5.5.5 - Modern web framework for building fast, content-focused websites
-- [React](https://react.dev/) v19.0.0 - UI library for building interactive components
-- [TypeScript](https://www.typescriptlang.org/) v5 - Type-safe JavaScript
-- [Tailwind CSS](https://tailwindcss.com/) v4.0.17 - Utility-first CSS framework
+This project is built with a modern, performance-oriented stack:
 
-## Prerequisites
+*   **Frontend**: [Astro 5](https://astro.build/) (Static/SSR hybrid), [React 19](https://react.dev/) (Interactive components)
+*   **Language**: [TypeScript 5](https://www.typescriptlang.org/)
+*   **Styling**: [Tailwind CSS 4](https://tailwindcss.com/), [Shadcn/ui](https://ui.shadcn.com/)
+*   **Backend & Auth**: [Supabase](https://supabase.com/) (PostgreSQL, Authentication)
+*   **AI Integration**: OpenRouter.ai (Access to LLMs)
+*   **Infrastructure**: Docker, DigitalOcean, GitHub Actions
 
-- Node.js v22.14.0 (as specified in `.nvmrc`)
-- npm (comes with Node.js)
+## Getting Started Locally
 
-## Getting Started
+Follow these steps to set up the project on your local machine.
 
-1. Clone the repository:
+### Prerequisites
 
-```bash
-git clone https://github.com/przeprogramowani/10x-astro-starter.git
-cd 10x-astro-starter
-```
+*   **Node.js**: Version `22.21.1` (as specified in `.nvmrc`)
+*   **npm**: Included with Node.js
 
-2. Install dependencies:
+### Installation
 
-```bash
-npm install
-```
+1.  **Clone the repository:**
+    ```bash
+    git clone https://github.com/your-org/10x-cards.git
+    cd 10x-cards
+    ```
 
-3. Run the development server:
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
 
-```bash
-npm run dev
-```
+3.  **Environment Setup:**
+    Create a `.env` file in the root directory and configure the necessary environment variables (Supabase URL, Anon Key, OpenRouter API Key).
 
-4. Build for production:
-
-```bash
-npm run build
-```
+4.  **Run the development server:**
+    ```bash
+    npm run dev
+    ```
+    The application will be available at `http://localhost:4321`.
 
 ## Available Scripts
 
-- `npm run dev` - Start development server
-- `npm run build` - Build for production
-- `npm run preview` - Preview production build
-- `npm run lint` - Run ESLint
-- `npm run lint:fix` - Fix ESLint issues
+| Command | Description |
+| :--- | :--- |
+| `npm run dev` | Starts the local development server with hot reloading. |
+| `npm run build` | Builds the project for production. |
+| `npm run preview` | Previews the production build locally. |
+| `npm run lint` | Runs ESLint to check for code quality issues. |
+| `npm run lint:fix`| Runs ESLint and automatically fixes fixable issues. |
+| `npm run format` | Formats code using Prettier. |
 
-## Project Structure
+## Project Scope
 
-```md
-.
-├── src/
-│   ├── layouts/    # Astro layouts
-│   ├── pages/      # Astro pages
-│   │   └── api/    # API endpoints
-│   ├── components/ # UI components (Astro & React)
-│   └── assets/     # Static assets
-├── public/         # Public assets
-```
+### In Scope (MVP)
+*   Web-based interface.
+*   Text-to-flashcard generation via API.
+*   Manual CRUD operations for flashcards.
+*   User Authentication (Sign up, Log in, Delete account).
+*   Basic spaced repetition study session.
 
-## AI Development Support
+### Out of Scope
+*   Mobile applications (iOS/Android).
+*   File imports (PDF, DOCX).
+*   Social sharing features.
+*   Gamification elements.
+*   Public API.
 
-This project is configured with AI development tools to enhance the development experience, providing guidelines for:
+## Project Status
 
-- Project structure
-- Coding practices
-- Frontend development
-- Styling with Tailwind
-- Accessibility best practices
-- Astro and React guidelines
+**Status**: In Development (MVP)
 
-### Cursor IDE
-
-The project includes AI rules in `.cursor/rules/` directory that help Cursor IDE understand the project structure and provide better code suggestions.
-
-### GitHub Copilot
-
-AI instructions for GitHub Copilot are available in `.github/copilot-instructions.md`
-
-### Windsurf
-
-The `.windsurfrules` file contains AI configuration for Windsurf.
-
-## Contributing
-
-Please follow the AI guidelines and coding practices defined in the AI configuration files when contributing to this project.
+The project is currently focused on delivering the core functionality described in the Product Requirements Document (PRD), specifically the AI generation flow and user management system.
 
 ## License
 
