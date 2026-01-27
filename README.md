@@ -70,17 +70,21 @@ Follow these steps to set up the project on your local machine.
 
 ### In Scope (MVP)
 *   Web-based interface.
-*   Text-to-flashcard generation via API.
+*   Text-to-flashcard generation via API (1k-10k characters).
 *   Manual CRUD operations for flashcards.
 *   User Authentication (Sign up, Log in, Delete account).
-*   Basic spaced repetition study session.
+*   Basic spaced repetition study session (using existing open-source algorithm).
+*   Flashcard generation statistics.
 
 ### Out of Scope
 *   Mobile applications (iOS/Android).
 *   File imports (PDF, DOCX).
-*   Social sharing features.
+*   Social sharing features between users.
 *   Gamification elements.
 *   Public API.
+*   Custom, advanced spaced repetition algorithm.
+*   Advanced notification system.
+*   Advanced keyword search.
 
 ## Project Status
 
